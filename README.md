@@ -36,4 +36,10 @@ python3 run_examples.py python3 solution.py
 
 ## When you finish
 
-Send your code file to Mateo (mateo@fulmis.ai) when you are done or at 90 minutes, with the time you started and the time you finished.
+Hand in by pull request, when you are done or at 90 minutes:
+
+1. Fork this repo.
+2. Put your code in a folder named after your GitHub username, for example `vicente/solution.cpp`.
+3. Open a pull request to this repo. In the description, write the time you started and the time you finished.
+
+Your solution will be public.
